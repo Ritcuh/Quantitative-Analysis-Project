@@ -1,0 +1,201 @@
+"region_id","hosp_jan","hosp_feb","hosp_mar"
+"Alabama_N",125,504,62
+"Alabama_E",50,200,792
+"Alabama_S",143,574,2260
+"Alabama_W",175,707,349
+"Alaska_N",778,3140,1563
+"Alaska_E",109,431,422
+"Alaska_S",243,970,474
+"Alaska_W",50,200,788
+"Arizona_N",572,2306,9139
+"Arizona_E",252,1003,491
+"Arizona_S",55,222,217
+"Arizona_W",50,203,101
+"Arkansas_N",699,2827,351
+"Arkansas_E",361,1447,5665
+"Arkansas_S",94,379,188
+"Arkansas_W",132,523,2065
+"California_N",317,1268,631
+"California_E",247,996,3908
+"California_S",50,203,100
+"California_W",362,1448,1440
+"Colorado_N",354,1405,694
+"Colorado_E",527,2130,2106
+"Colorado_S",174,698,2755
+"Colorado_W",95,382,187
+"Connecticut_N",260,1034,1028
+"Connecticut_E",50,203,101
+"Connecticut_S",133,530,2109
+"Connecticut_W",50,200,98
+"Delaware_N",61,244,120
+"Delaware_E",238,962,940
+"Delaware_S",50,204,805
+"Delaware_W",926,3735,1844
+"Florida_N",379,1522,6052
+"Florida_E",50,201,200
+"Florida_S",1014,4025,2002
+"Florida_W",94,376,186
+"Georgia_N",176,700,2787
+"Georgia_E",556,2208,1091
+"Georgia_S",50,201,197
+"Georgia_W",243,969,475
+"Hawaii_N",50,203,100
+"Hawaii_E",277,1100,4316
+"Hawaii_S",1016,4105,2019
+"Hawaii_W",58,231,226
+"Idaho_N",50,200,198
+"Idaho_E",388,1546,761
+"Idaho_S",270,1073,4209
+"Idaho_W",130,520,256
+"Illinois_N",164,654,325
+"Illinois_E",50,201,802
+"Illinois_S",159,640,78
+"Illinois_W",50,203,806
+"Indiana_N",81,323,40
+"Indiana_E",184,735,2919
+"Indiana_S",897,3600,1779
+"Indiana_W",224,888,3474
+"Iowa_N",236,952,116
+"Iowa_E",54,219,107
+"Iowa_S",747,2975,11750
+"Iowa_W",261,1036,4049
+"Kansas_N",58,231,115
+"Kansas_E",62,247,122
+"Kansas_S",812,3227,3152
+"Kansas_W",223,889,3504
+"Kentucky_N",195,785,3089
+"Kentucky_E",160,640,78
+"Kentucky_S",181,720,2863
+"Kentucky_W",269,1084,537
+"Louisiana_N",96,389,1530
+"Louisiana_E",245,972,483
+"Louisiana_S",316,1264,155
+"Louisiana_W",291,1162,4584
+"Maine_N",318,1263,1253
+"Maine_E",196,776,386
+"Maine_S",244,966,3843
+"Maine_W",61,244,120
+"Maryland_N",114,457,1804
+"Maryland_E",50,203,25
+"Maryland_S",50,200,99
+"Maryland_W",296,1182,4639
+"Massachusetts_N",50,204,797
+"Massachusetts_E",1553,6219,24292
+"Massachusetts_S",255,1018,126
+"Massachusetts_W",50,201,99
+"Michigan_N",963,3817,15120
+"Michigan_E",196,777,3085
+"Michigan_S",77,308,153
+"Michigan_W",735,2937,364
+"Minnesota_N",86,346,171
+"Minnesota_E",188,757,371
+"Minnesota_S",50,203,200
+"Minnesota_W",173,701,2746
+"Mississippi_N",541,2183,8648
+"Mississippi_E",90,364,44
+"Mississippi_S",50,203,99
+"Mississippi_W",369,1472,5785
+"Missouri_N",195,779,383
+"Missouri_E",77,310,1217
+"Missouri_S",195,781,770
+"Missouri_W",50,200,99
+"Montana_N",339,1343,668
+"Montana_E",50,203,803
+"Montana_S",149,598,584
+"Montana_W",156,629,308
+"Nebraska_N",1071,4283,16948
+"Nebraska_E",216,864,424
+"Nebraska_S",150,595,74
+"Nebraska_W",50,200,797
+"Nevada_N",644,2580,10257
+"Nevada_E",214,866,108
+"Nevada_S",50,203,100
+"Nevada_W",50,202,792
+"New Hampshire_N",946,3821,15168
+"New Hampshire_E",176,703,349
+"New Hampshire_S",240,954,475
+"New Hampshire_W",182,725,712
+"New Jersey_N",122,484,239
+"New Jersey_E",248,989,981
+"New Jersey_S",74,296,1159
+"New Jersey_W",141,562,278
+"New Mexico_N",291,1156,1145
+"New Mexico_E",825,3330,1644
+"New Mexico_S",308,1235,609
+"New Mexico_W",210,841,3352
+"New York_N",233,932,460
+"New York_E",50,200,25
+"New York_S",118,470,1835
+"New York_W",50,201,794
+"North Carolina_N",66,264,1035
+"North Carolina_E",365,1447,5747
+"North Carolina_S",66,261,32
+"North Carolina_W",1369,5433,2704
+"North Dakota_N",173,688,338
+"North Dakota_E",50,200,794
+"North Dakota_S",531,2118,2101
+"North Dakota_W",134,536,267
+"Ohio_N",94,378,187
+"Ohio_E",641,2568,10103
+"Ohio_S",50,201,797
+"Ohio_W",166,668,83
+"Oklahoma_N",50,201,99
+"Oklahoma_E",349,1393,1377
+"Oklahoma_S",1154,4588,2269
+"Oklahoma_W",94,379,1493
+"Oregon_N",50,201,197
+"Oregon_E",323,1295,637
+"Oregon_S",252,1012,3953
+"Oregon_W",140,564,277
+"Pennsylvania_N",212,853,418
+"Pennsylvania_E",50,201,786
+"Pennsylvania_S",333,1344,664
+"Pennsylvania_W",50,203,202
+"Rhode Island_N",96,381,46
+"Rhode Island_E",139,558,274
+"Rhode Island_S",1830,7369,29299
+"Rhode Island_W",235,931,3644
+"South Carolina_N",165,655,326
+"South Carolina_E",50,202,798
+"South Carolina_S",391,1558,770
+"South Carolina_W",391,1578,1554
+"South Dakota_N",50,200,100
+"South Dakota_E",50,204,810
+"South Dakota_S",950,3783,1884
+"South Dakota_W",300,1210,1190
+"Tennessee_N",253,1023,127
+"Tennessee_E",176,709,2798
+"Tennessee_S",268,1073,4202
+"Tennessee_W",304,1216,604
+"Texas_N",90,357,177
+"Texas_E",212,854,851
+"Texas_S",403,1625,802
+"Texas_W",410,1639,6530
+"Utah_N",333,1345,5295
+"Utah_E",160,648,642
+"Utah_S",363,1465,723
+"Utah_W",50,201,99
+"Vermont_N",61,244,968
+"Vermont_E",50,202,25
+"Vermont_S",61,244,121
+"Vermont_W",607,2435,9660
+"Virginia_N",86,342,42
+"Virginia_E",1529,6104,24260
+"Virginia_S",275,1097,4332
+"Virginia_W",50,201,99
+"Washington_N",418,1672,206
+"Washington_E",203,814,3192
+"Washington_S",105,416,204
+"Washington_W",518,2060,8142
+"West Virginia_N",50,200,197
+"West Virginia_E",262,1045,4113
+"West Virginia_S",50,202,100
+"West Virginia_W",221,894,441
+"Wisconsin_N",509,2040,1012
+"Wisconsin_E",62,249,982
+"Wisconsin_S",50,200,785
+"Wisconsin_W",166,660,81
+"Wyoming_N",292,1165,4621
+"Wyoming_E",161,640,318
+"Wyoming_S",158,630,78
+"Wyoming_W",50,202,802

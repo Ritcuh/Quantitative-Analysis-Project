@@ -1,0 +1,201 @@
+"state","county","region_id","cases_jan","cases_feb","cases_mar"
+"Alabama","N","Alabama_N",497,2000,1004
+"Alabama","E","Alabama_E",200,794,3184
+"Alabama","S","Alabama_S",568,2277,9085
+"Alabama","W","Alabama_W",696,2805,1403
+"Alaska","N","Alaska_N",3086,12450,6282
+"Alaska","E","Alaska_E",431,1708,6785
+"Alaska","S","Alaska_S",965,3846,1906
+"Alaska","W","Alaska_W",200,795,3170
+"Arizona","N","Arizona_N",2269,9144,36744
+"Arizona","E","Arizona_E",999,3977,1975
+"Arizona","S","Arizona_S",218,880,3491
+"Arizona","W","Arizona_W",200,804,405
+"Arkansas","N","Arkansas_N",2775,11210,5649
+"Arkansas","E","Arkansas_E",1433,5737,22774
+"Arkansas","S","Arkansas_S",375,1504,754
+"Arkansas","W","Arkansas_W",523,2075,8302
+"California","N","California_N",1258,5030,2535
+"California","E","California_E",981,3948,15713
+"California","S","California_S",200,806,401
+"California","W","California_W",1437,5743,23155
+"Colorado","N","Colorado_N",1403,5573,2791
+"Colorado","E","Colorado_E",2091,8446,33867
+"Colorado","S","Colorado_S",690,2768,11078
+"Colorado","W","Colorado_W",378,1516,753
+"Connecticut","N","Connecticut_N",1030,4100,16537
+"Connecticut","E","Connecticut_E",200,806,405
+"Connecticut","S","Connecticut_S",527,2100,8480
+"Connecticut","W","Connecticut_W",200,793,395
+"Delaware","N","Delaware_N",244,968,481
+"Delaware","E","Delaware_E",945,3815,15109
+"Delaware","S","Delaware_S",200,807,3235
+"Delaware","W","Delaware_W",3677,14813,7415
+"Florida","N","Florida_N",1503,6037,24332
+"Florida","E","Florida_E",200,798,3207
+"Florida","S","Florida_S",4025,15962,8049
+"Florida","W","Florida_W",373,1493,749
+"Georgia","N","Georgia_N",700,2775,11206
+"Georgia","E","Georgia_E",2207,8757,4385
+"Georgia","S","Georgia_S",200,797,3173
+"Georgia","W","Georgia_W",963,3841,1910
+"Hawaii","N","Hawaii_N",200,805,402
+"Hawaii","E","Hawaii_E",1099,4364,17351
+"Hawaii","S","Hawaii_S",4032,16278,8116
+"Hawaii","W","Hawaii_W",230,917,3643
+"Idaho","N","Idaho_N",200,794,3190
+"Idaho","E","Idaho_E",1541,6130,3060
+"Idaho","S","Idaho_S",1070,4254,16923
+"Idaho","W","Idaho_W",517,2061,1028
+"Illinois","N","Illinois_N",650,2593,1305
+"Illinois","E","Illinois_E",200,798,3223
+"Illinois","S","Illinois_S",632,2539,1260
+"Illinois","W","Illinois_W",200,806,3241
+"Indiana","N","Indiana_N",322,1279,639
+"Indiana","E","Indiana_E",730,2914,11737
+"Indiana","S","Indiana_S",3560,14275,7154
+"Indiana","W","Indiana_W",889,3523,13966
+"Iowa","N","Iowa_N",935,3774,1874
+"Iowa","E","Iowa_E",215,868,431
+"Iowa","S","Iowa_S",2963,11798,47239
+"Iowa","W","Iowa_W",1035,4110,16280
+"Kansas","N","Kansas_N",229,915,461
+"Kansas","E","Kansas_E",246,980,492
+"Kansas","S","Kansas_S",3221,12797,50694
+"Kansas","W","Kansas_W",887,3525,14086
+"Kentucky","N","Kentucky_N",772,3114,12421
+"Kentucky","E","Kentucky_E",634,2537,1260
+"Kentucky","S","Kentucky_S",718,2854,11512
+"Kentucky","W","Kentucky_W",1068,4300,2160
+"Louisiana","N","Louisiana_N",382,1541,6151
+"Louisiana","E","Louisiana_E",973,3853,1941
+"Louisiana","S","Louisiana_S",1253,5011,2496
+"Louisiana","W","Louisiana_W",1153,4608,18430
+"Maine","N","Maine_N",1263,5008,20149
+"Maine","E","Maine_E",776,3079,1550
+"Maine","S","Maine_S",967,3829,15450
+"Maine","W","Maine_W",244,967,481
+"Maryland","N","Maryland_N",452,1814,7254
+"Maryland","E","Maryland_E",200,806,404
+"Maryland","S","Maryland_S",200,794,397
+"Maryland","W","Maryland_W",1175,4686,18650
+"Massachusetts","N","Massachusetts_N",200,807,3203
+"Massachusetts","E","Massachusetts_E",6164,24660,97664
+"Massachusetts","S","Massachusetts_S",1012,4037,2029
+"Massachusetts","W","Massachusetts_W",200,796,397
+"Michigan","N","Michigan_N",3822,15138,60791
+"Michigan","E","Michigan_E",776,3080,12404
+"Michigan","S","Michigan_S",305,1223,614
+"Michigan","W","Michigan_W",2916,11647,5844
+"Minnesota","N","Minnesota_N",340,1373,688
+"Minnesota","E","Minnesota_E",747,3002,1490
+"Minnesota","S","Minnesota_S",200,805,3213
+"Minnesota","W","Minnesota_W",688,2779,11042
+"Mississippi","N","Mississippi_N",2147,8658,34769
+"Mississippi","E","Mississippi_E",359,1444,717
+"Mississippi","S","Mississippi_S",200,806,400
+"Mississippi","W","Mississippi_W",1465,5839,23258
+"Missouri","N","Missouri_N",775,3088,1539
+"Missouri","E","Missouri_E",307,1230,4894
+"Missouri","S","Missouri_S",773,3097,12393
+"Missouri","W","Missouri_W",200,793,400
+"Montana","N","Montana_N",1345,5327,2685
+"Montana","E","Montana_E",200,804,3228
+"Montana","S","Montana_S",592,2373,9398
+"Montana","W","Montana_W",620,2493,1239
+"Nebraska","N","Nebraska_N",4249,16986,68139
+"Nebraska","E","Nebraska_E",858,3426,1705
+"Nebraska","S","Nebraska_S",595,2359,1188
+"Nebraska","W","Nebraska_W",200,794,3204
+"Nevada","N","Nevada_N",2556,10230,41238
+"Nevada","E","Nevada_E",851,3433,1731
+"Nevada","S","Nevada_S",200,806,401
+"Nevada","W","Nevada_W",200,802,3185
+"New Hampshire","N","New Hampshire_N",3753,15151,60981
+"New Hampshire","E","New Hampshire_E",697,2787,1405
+"New Hampshire","S","New Hampshire_S",954,3782,1909
+"New Hampshire","W","New Hampshire_W",724,2875,11454
+"New Jersey","N","New Jersey_N",484,1919,960
+"New Jersey","E","New Jersey_E",984,3923,15776
+"New Jersey","S","New Jersey_S",293,1172,4658
+"New Jersey","W","New Jersey_W",561,2230,1119
+"New Mexico","N","New Mexico_N",1154,4583,18417
+"New Mexico","E","New Mexico_E",3276,13206,6608
+"New Mexico","S","New Mexico_S",1223,4899,2450
+"New Mexico","W","New Mexico_W",832,3337,13477
+"New York","N","New York_N",923,3695,1848
+"New York","E","New York_E",200,795,397
+"New York","S","New York_S",467,1862,7376
+"New York","W","New York_W",200,798,3193
+"North Carolina","N","North Carolina_N",262,1046,4163
+"North Carolina","E","North Carolina_E",1448,5738,23104
+"North Carolina","S","North Carolina_S",260,1036,517
+"North Carolina","W","North Carolina_W",5435,21545,10872
+"North Dakota","N","North Dakota_N",686,2729,1357
+"North Dakota","E","North Dakota_E",200,795,3191
+"North Dakota","S","North Dakota_S",2108,8400,33792
+"North Dakota","W","North Dakota_W",532,2125,1072
+"Ohio","N","Ohio_N",375,1499,752
+"Ohio","E","Ohio_E",2543,10183,40618
+"Ohio","S","Ohio_S",200,796,3204
+"Ohio","W","Ohio_W",658,2648,1331
+"Oklahoma","N","Oklahoma_N",200,798,397
+"Oklahoma","E","Oklahoma_E",1387,5525,22141
+"Oklahoma","S","Oklahoma_S",4581,18193,9123
+"Oklahoma","W","Oklahoma_W",374,1501,6003
+"Oregon","N","Oregon_N",200,796,3168
+"Oregon","E","Oregon_E",1283,5135,2563
+"Oregon","S","Oregon_S",1002,4012,15891
+"Oregon","W","Oregon_W",556,2235,1112
+"Pennsylvania","N","Pennsylvania_N",843,3384,1680
+"Pennsylvania","E","Pennsylvania_E",200,796,3159
+"Pennsylvania","S","Pennsylvania_S",1322,5329,2669
+"Pennsylvania","W","Pennsylvania_W",200,806,3249
+"Rhode Island","N","Rhode Island_N",381,1512,749
+"Rhode Island","E","Rhode Island_E",551,2213,1103
+"Rhode Island","S","Rhode Island_S",7263,29224,117794
+"Rhode Island","W","Rhode Island_W",932,3692,14650
+"South Carolina","N","South Carolina_N",653,2599,1310
+"South Carolina","E","South Carolina_E",200,802,3208
+"South Carolina","S","South Carolina_S",1552,6179,3097
+"South Carolina","W","South Carolina_W",1551,6258,24990
+"South Dakota","N","South Dakota_N",200,794,401
+"South Dakota","E","South Dakota_E",200,808,3255
+"South Dakota","S","South Dakota_S",3770,15001,7574
+"South Dakota","W","South Dakota_W",1191,4798,19133
+"Tennessee","N","Tennessee_N",1006,4055,2043
+"Tennessee","E","Tennessee_E",698,2810,11248
+"Tennessee","S","Tennessee_S",1065,4254,16892
+"Tennessee","W","Tennessee_W",1208,4822,2430
+"Texas","N","Texas_N",357,1416,713
+"Texas","E","Texas_E",842,3388,13686
+"Texas","S","Texas_S",1600,6445,3224
+"Texas","W","Texas_W",1626,6500,26255
+"Utah","N","Utah_N",1321,5332,21290
+"Utah","E","Utah_E",636,2569,10316
+"Utah","S","Utah_S",1441,5811,2906
+"Utah","W","Utah_W",200,798,400
+"Vermont","N","Vermont_N",241,967,3893
+"Vermont","E","Vermont_E",200,800,401
+"Vermont","S","Vermont_S",243,968,488
+"Vermont","W","Vermont_W",2410,9655,38836
+"Virginia","N","Virginia_N",342,1357,683
+"Virginia","E","Virginia_E",6068,24205,97537
+"Virginia","S","Virginia_S",1091,4351,17417
+"Virginia","W","Virginia_W",200,797,398
+"Washington","N","Washington_N",1657,6629,3317
+"Washington","E","Washington_E",804,3228,12835
+"Washington","S","Washington_S",416,1648,819
+"Washington","W","Washington_W",2056,8168,32734
+"West Virginia","N","West Virginia_N",200,793,3172
+"West Virginia","E","West Virginia_E",1038,4143,16538
+"West Virginia","S","West Virginia_S",200,801,403
+"West Virginia","W","West Virginia_W",879,3546,1772
+"Wisconsin","N","Wisconsin_N",2021,8089,4070
+"Wisconsin","E","Wisconsin_E",247,987,3950
+"Wisconsin","S","Wisconsin_S",200,792,3156
+"Wisconsin","W","Wisconsin_W",658,2617,1300
+"Wyoming","N","Wyoming_N",1159,4619,18578
+"Wyoming","E","Wyoming_E",637,2538,1279
+"Wyoming","S","Wyoming_S",628,2498,1248
+"Wyoming","W","Wyoming_W",200,803,3224
